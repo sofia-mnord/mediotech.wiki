@@ -3,6 +3,7 @@
 * [Risklista](https://github.com/sofia-mnord/mediotech/wiki/Risklista)
 * [Kravspecifikation](https://github.com/sofia-mnord/mediotech/wiki/Kravspecifikation)
 * [Arkitektur](https://github.com/sofia-mnord/mediotech/wiki/Arkitektur)
+* [Product backlog](https://github.com/sofia-mnord/mediotech/wiki/Product-backlog)
 
 ## Testning
 * [Testspecifikation](https://github.com/sofia-mnord/mediotech/wiki/Testspecifikation)
