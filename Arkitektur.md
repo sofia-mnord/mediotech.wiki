@@ -1,24 +1,16 @@
-## Översikt
-Det här projektet är ett webbaserat system för att hantera utlåning och återlämning av medicinteknisk utrustning inom vården. Systemet bygger på webbkomponenter, modulär JavaScript, samt Firebase för autentisering och datalagring.
-Applikationen består av separata vyer för:
-* Startsida med navigation
-* Utlåning (registrera nya lån)
-* Återlämning
-* Översikt (lista över aktiva lån)
+Applikationen är uppbyggd enligt en lagerarkitektur (Layered Architecture), vilket innebär att systemet är indelat i separata lager med tydligt definierade ansvarsområden. Denna struktur gör applikationen lättare att underhålla, vidareutveckla och testa.
 
-## Huvudkomponenter
+## Lager i applikationen:
+**1. Presentationslager (UI):**
+Består av HTML, CSS och JavaScript och ansvarar för det användaren ser och interagerar med, såsom formulär och knappar.
 
-### Frontend 
-* Byggd med HTML, CSS och JavaScript-moduler
-* Använder webbkomponenter för återanvändbara delar:
- - `my-loan-details`: visar detaljer om ett lån
- - `my-overview-table`: visar en tabell över lån
- - `my-loan-form`: formulär för att registrera ett lån
- - `my-return-form`: formulär för återlämning
- - `my-logout-button`: hanterar användarens utloggning
+**2. Applikationslogik:**
+JavaScript-komponenter hanterar händelser, validerar formulärdata och styr navigering samt samverkan mellan olika delar av systemet.
 
-### Backend
-* Firebase Hosting
-* Firebase Authentication - hanterar inloggning/utloggning
-* Firebase Firestore - lagrar data om lån, utrustning, patient, etc.
-* Autentisering skyddar alla sidor (auth-guard)
+**3. Data Access-lager:**
+Kod som kommunicerar med Firebase – exempelvis för att skapa, läsa eller uppdatera poster i databasen.
+
+**4. Backend (tjänstelager):**
+Firebase används som backend och erbjuder autentisering, datalagring (Firestore), och statisk hosting.
+
+Lagerarkitektur skapar en tydlig separation mellan gränssnitt, logik och datalagring och underlättar framtida förändringar, exempelvis byte av backend eller utbyggnad med fler funktioner. Det gör det enklare att felsöka och testa enskilda delar och stödjer återanvändning av logik, t.ex. samma datatjänst kan användas på flera sidor.
