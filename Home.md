@@ -1,9 +1,12 @@
 ## Dokumentation
-* Projektvision
-* Risklista
-* Kravspecifikation
+* [Projektvision](https://github.com/sofia-mnord/mediotech/wiki/Projektvision)
+* [Risklista](https://github.com/sofia-mnord/mediotech/wiki/Risklista)
+* [Kravspecifikation](https://github.com/sofia-mnord/mediotech/wiki/Kravspecifikation)
 
 ## Testning
-* Testspecifikation
-* Testrapport 1
+* [Testspecifikation](https://github.com/sofia-mnord/mediotech/wiki/Testspecifikation)
+* [Testrapport 1](https://github.com/sofia-mnord/mediotech/wiki/Testrapport-1)
+* [Testrapport 3](https://github.com/sofia-mnord/mediotech/wiki/Testrapport-3)
+* [Testrapport 4](https://github.com/sofia-mnord/mediotech/wiki/Testrapport-4)
+* [Testrapport 5](https://github.com/sofia-mnord/mediotech/wiki/Testrapport-5)
 
