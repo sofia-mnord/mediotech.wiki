@@ -2,6 +2,7 @@
 * [Projektvision](https://github.com/sofia-mnord/mediotech/wiki/Projektvision)
 * [Risklista](https://github.com/sofia-mnord/mediotech/wiki/Risklista)
 * [Kravspecifikation](https://github.com/sofia-mnord/mediotech/wiki/Kravspecifikation)
+* [Arkitektur](https://github.com/sofia-mnord/mediotech/wiki/Arkitektur)
 
 ## Testning
 * [Testspecifikation](https://github.com/sofia-mnord/mediotech/wiki/Testspecifikation)
